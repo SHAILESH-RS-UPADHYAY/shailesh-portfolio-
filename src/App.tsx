@@ -422,7 +422,7 @@ function Experience() {
                 <div className="min-w-0">
                   <h3 className="font-museo text-2xl md:text-3xl text-fg/95">{e.role}</h3>
                   <p className="font-oxanium text-base md:text-lg text-fg/65 mt-1.5">
-                    <span className="text-fg/90">{e.org}</span> — {e.note}
+                    <span className="text-fg/90">{e.org}</span> · {e.note}
                   </p>
                   {e.links.length > 0 && (
                     <div className="flex flex-wrap gap-2 mt-4">{e.links.map((l) => <ExtLink key={l.href} href={l.href}>{l.label}</ExtLink>)}</div>
@@ -585,7 +585,7 @@ function Contact() {
   const cards = [
     { label: 'GitHub', sub: '@SHAILESH-RS-UPADHYAY', href: profile.github, icon: 'github' as const },
     { label: 'LinkedIn', sub: 'Shailesh Upadhyay', href: profile.linkedin, icon: 'linkedin' as const },
-    { label: 'Resume', sub: 'PDF · 1 page', href: asset('resume.pdf?v=20261117'), icon: 'file' as const },
+    { label: 'Resume', sub: 'PDF · 1 page', href: asset('resume.pdf?v=20261201'), icon: 'file' as const },
   ]
   return (
     <section id="contact" className="relative min-h-[calc(100dvh-4.5rem)] md:min-h-[calc(100dvh-5rem)] flex items-center py-16 md:py-20 px-5 md:px-10 border-t border-fg/[0.05] overflow-hidden">
